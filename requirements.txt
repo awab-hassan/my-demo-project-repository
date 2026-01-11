@@ -1,0 +1,13 @@
+Stage 1
+
+Code add , code changes
+
+git add . | git add file_name
+
+Stage 2 
+
+Code lock / commit 
+
+Stage 3
+
+Code changes --> push (Github/Gitlab)
